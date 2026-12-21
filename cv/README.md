@@ -1,9 +1,11 @@
 # CV
 
-The latest CV PDF has not been added to this repository yet.
+The public repository contains a recruiter-readable Markdown version of the latest CV:
 
-To publish it, upload the PDF into this folder using the filename:
+- [Mahmoud Ahmed Alaghory — QA CV](Mahmoud_Ahmed_Alaghory_QA.md)
+
+The original PDF exists in the working portfolio source, but this GitHub connector cannot upload binary PDF content directly. A PDF can be added later with the filename:
 
 `Mahmoud_Ahmed_Alaghory_QA.pdf`
 
-Once uploaded, add a direct download link to the main README and portfolio website.
+The website currently links to the Markdown CV so the portfolio has a working CV immediately.
