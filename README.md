@@ -1,82 +1,136 @@
 # Mahmoud Ahmed Alaghory — QA & Test Automation Portfolio
 
-QA & Test Automation Engineer with hands-on experience testing web and mobile products across enterprise trade, e-commerce, POS, healthcare, logistics, and SaaS systems.
+[![Playwright Login CI](https://github.com/mahmoudalaghory/QA-Portfolio/actions/workflows/playwright.yml/badge.svg)](https://github.com/mahmoudalaghory/QA-Portfolio/actions/workflows/playwright.yml)
 
-## Focus Areas
+**QA & Test Automation Engineer** with hands-on experience testing web and mobile products across enterprise trade, e-commerce, POS, healthcare, logistics, and SaaS systems.
+
+🌐 **Live portfolio:** https://mahmoudalaghory.github.io/QA-Portfolio/  
+💼 **LinkedIn:** https://linkedin.com/in/mahmoud-alaghory24y  
+📧 **Email:** mahmoudalaghory83@gmail.com
+
+## What I Test
+
 - Manual & exploratory testing
 - Functional, regression, smoke, sanity, and end-to-end testing
 - UI automation with Selenium and Playwright
 - API testing with Postman and Rest Assured
-- Mobile testing with Appium
+- Mobile automation with Appium
 - Performance testing with JMeter
 - SQL & database validation
-- Defect reporting and lifecycle management with Jira
-- Git & GitHub
+- Accessibility, localization, RTL, responsive, and error-state testing
+- Defect reporting, triage, retesting, and release-quality analysis with Jira
 
 ## Professional Experience
+
 ### QA & Test Automation Engineer — Octagator Egypt
 **Aug 2023 — Present**
 
 Products tested:
-- Octagator System — Enterprise Trade Platform (Web & Mobile)
-- Toyagator System — Toys E-Commerce Platform (Web & Mobile)
-- POS System — Point of Sale Web Application
-- Homagator — E-Commerce Platform (Web & Mobile)
+- **Octagator System** — Enterprise Trade Platform (Web & Mobile)
+- **Toyagator System** — Toys E-Commerce Platform (Web & Mobile)
+- **POS System** — Point of Sale Web Application
+- **Homagator** — E-Commerce Platform (Web & Mobile)
 
 Selected responsibilities:
+- Analyze requirements and user stories for testability
 - Design and execute test cases and test scenarios
-- Execute end-to-end testing across web applications
+- Execute end-to-end and regression testing
 - Build and maintain UI automation
-- Perform API testing
-- Review requirements and user stories for testability
+- Perform API validation
+- Investigate defects using UI + Network + API evidence
 - Log, track, retest, and verify defects in Jira
-- Collaborate with developers during defect investigation and resolution
+- Collaborate with developers on root-cause isolation
 
 ## Freelance QA Projects
-- Ocurithm — Eye Clinic Management System (Web & Mobile)
-- Efemto — Logistics System (Web & Mobile)
-- Pharmacy System — SaaS E-Commerce (Web & Mobile)
 
-## Featured Portfolio Work
-### Playwright Login Automation — SauceDemo
-TypeScript + Playwright suite covering positive, negative, validation, locked-user, keyboard, and multi-profile login scenarios.
+- **Ocurithm** — Eye Clinic Management System (Web & Mobile)
+- **Efemto** — Logistics System (Web & Mobile)
+- **Pharmacy System** — SaaS E-Commerce (Web & Mobile)
 
-[`Automation script`](automation/playwright/tests/auth/login.spec.ts) · [`Automation project guide`](automation/playwright/README.md)
+## Featured QA Work
 
-### E-Commerce Product Creation QA Case Study
-Sanitized case study covering UI/API reconciliation, idempotency, partial saves, localization, accessibility, and data integrity.
+### 🎭 Playwright + TypeScript
+SauceDemo login automation covering positive, negative, validation, locked-user, keyboard, and multi-profile scenarios.
 
-[`Read case study`](projects/octagator-case-study.md)
+- [Automation project guide](automation/playwright/README.md)
+- [Login automation script](automation/playwright/tests/auth/login.spec.ts)
+- [Test evidence & cross-browser investigation](automation/playwright/results/README.md)
+- [GitHub Actions workflow](.github/workflows/playwright.yml)
 
-### Sample Jira Bug Report
-[`View bug report`](artifacts/sample-bug-report.md)
+### ☕ Selenium + Java
+A concise SauceDemo login automation example.
 
-### Login Test Cases
-[`View test cases`](artifacts/login-test-cases.md)
+- [Selenium sample](automation/selenium/SauceDemoLoginTest.java)
+- [Guide](automation/selenium/README.md)
 
-## Tools
+### 🔌 API Testing — Postman
+A runnable public Postman collection using JSONPlaceholder with status, response-time, and body assertions.
+
+- [API testing guide](api/postman/README.md)
+- [Postman collection](api/postman/QA-Portfolio.postman_collection.json)
+
+### 📈 Performance Testing — JMeter
+A small, public-safe JMeter smoke/load sample with multiple virtual users and HTTP assertions.
+
+- [Performance testing guide](performance/jmeter/README.md)
+- [JMeter test plan](performance/jmeter/jsonplaceholder-smoke.jmx)
+
+### 📱 Mobile Automation — Appium
+A Java Appium example showing Android driver setup, accessibility locators, assertions, and teardown.
+
+- [Appium guide](mobile/appium/README.md)
+- [Appium sample](mobile/appium/ApiDemosSmokeTest.java)
+
+### 🗄️ SQL & Database Validation
+Generic e-commerce QA queries covering duplicates, negative stock, orphan rows, and order-total reconciliation.
+
+- [SQL guide](database/sql/README.md)
+- [Validation queries](database/sql/ecommerce-validation.sql)
+
+### 🧪 E-Commerce QA Case Study
+A sanitized example demonstrating UI → Network → API → Stored Data validation, idempotency investigation, partial-save analysis, localization, accessibility, and data-integrity testing.
+
+- [Read the case study](projects/octagator-case-study.md)
+
+### 🐞 QA Artifacts
+- [Sample Jira bug report](artifacts/sample-bug-report.md)
+- [Login test cases](artifacts/login-test-cases.md)
+
+## Test Design Techniques
+
+- Equivalence Partitioning
+- Boundary Value Analysis
+- Decision Tables
+- State Transition Testing
+- Error Guessing
+- Scenario / Use Case Testing
+- Pairwise Testing
+- Positive & Negative Testing
+- Regression Testing
+
+## Toolset
+
 | Area | Tools |
 |---|---|
-| Automation | Selenium, Playwright |
-| API | Postman, Rest Assured |
+| UI Automation | Playwright, Selenium |
+| API Testing | Postman, Rest Assured |
 | Mobile | Appium |
 | Performance | JMeter |
-| Defect Management | Jira |
 | Database | SQL |
-| Version Control | Git, GitHub |
-| Programming | Java, C++ |
+| Defect Management | Jira |
+| Version Control / CI | Git, GitHub, GitHub Actions |
+| Programming | Java, TypeScript, C++ |
+
+## CV
+
+- [View CV as Markdown](cv/Mahmoud_Ahmed_Alaghory_QA.md)
+- The latest PDF version can be added to the same folder when binary upload is available.
 
 ## Education
+
 **Faculty of Computer and Information** — 2019–2022  
 Graduation Project: Charity system for needy people — **Grade A+**
 
-## Contact
-- LinkedIn: https://linkedin.com/in/mahmoud-alaghory24y
-- Email: mahmoudalaghory83@gmail.com
-- GitHub: https://github.com/mahmoudalaghory
+---
 
-## Portfolio Website
-The static portfolio website is included in `index.html` with its stylesheet in `styles.css`. To publish it, open **Settings → Pages**, select **Deploy from a branch**, choose **main** and **/(root)**, then save. GitHub Pages will show the published URL in that section.
-
-## CV
-The CV upload instructions are in [`cv/README.md`](cv/README.md). The PDF itself still needs to be uploaded to the repository.
+> Private company URLs, credentials, customer information, tenant identifiers, and proprietary source code are intentionally excluded from this public portfolio.
