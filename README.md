@@ -75,5 +75,8 @@ Graduation Project: Charity system for needy people — **Grade A+**
 - Email: mahmoudalaghory83@gmail.com
 - GitHub: https://github.com/mahmoudalaghory
 
+## Portfolio Website
+The static portfolio website is included in `index.html` with its stylesheet in `styles.css`. To publish it, open **Settings → Pages**, select **Deploy from a branch**, choose **main** and **/(root)**, then save. GitHub Pages will show the published URL in that section.
+
 ## CV
-[`Download CV`](cv/Mahmoud_Ahmed_Alaghory_QA.pdf)
+The CV upload instructions are in [`cv/README.md`](cv/README.md). The PDF itself still needs to be uploaded to the repository.
