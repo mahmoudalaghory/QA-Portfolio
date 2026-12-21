@@ -123,8 +123,7 @@ A sanitized example demonstrating UI → Network → API → Stored Data validat
 
 ## CV
 
-- [View CV as Markdown](cv/Mahmoud_Ahmed_Alaghory_QA.md)
-- The latest PDF version can be added to the same folder when binary upload is available.
+- [View CV](cv/Mahmoud_Ahmed_Alaghory_QA.md)
 
 ## Education
 
