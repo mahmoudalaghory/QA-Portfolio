@@ -1,0 +1,94 @@
+{
+  "info": {
+    "name": "QA Portfolio - API Testing Sample",
+    "description": "Public-safe Postman sample using JSONPlaceholder.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "GET single post",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://jsonplaceholder.typicode.com/posts/1",
+          "protocol": "https",
+          "host": [
+            "jsonplaceholder",
+            "typicode",
+            "com"
+          ],
+          "path": [
+            "posts",
+            "1"
+          ]
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('Status code is 200', function () { pm.response.to.have.status(200); });",
+              "pm.test('Response time is below 1500 ms', function () { pm.expect(pm.response.responseTime).to.be.below(1500); });",
+              "const body = pm.response.json();",
+              "pm.test('Required fields exist', function () {",
+              "  pm.expect(body).to.have.property('id', 1);",
+              "  pm.expect(body).to.have.property('userId');",
+              "  pm.expect(body).to.have.property('title');",
+              "  pm.expect(body).to.have.property('body');",
+              "});"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "POST create post",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"title\": \"QA portfolio\",\n  \"body\": \"API test sample\",\n  \"userId\": 1\n}"
+        },
+        "url": {
+          "raw": "https://jsonplaceholder.typicode.com/posts",
+          "protocol": "https",
+          "host": [
+            "jsonplaceholder",
+            "typicode",
+            "com"
+          ],
+          "path": [
+            "posts"
+          ]
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('Status code is 201', function () { pm.response.to.have.status(201); });",
+              "const body = pm.response.json();",
+              "pm.test('Created response contains submitted values', function () {",
+              "  pm.expect(body.title).to.eql('QA portfolio');",
+              "  pm.expect(body.body).to.eql('API test sample');",
+              "  pm.expect(body.userId).to.eql(1);",
+              "  pm.expect(body).to.have.property('id');",
+              "});"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}
