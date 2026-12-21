@@ -1,11 +1,7 @@
 # CV
 
-The public repository contains a recruiter-readable Markdown version of the latest CV:
+- [View Mahmoud Ahmed Alaghory's QA CV](Mahmoud_Ahmed_Alaghory_QA.md)
 
-- [Mahmoud Ahmed Alaghory — QA CV](Mahmoud_Ahmed_Alaghory_QA.md)
+This public version contains the same professional experience, projects, education, and skills used in the portfolio, formatted for easy review directly on GitHub.
 
-The original PDF exists in the working portfolio source, but this GitHub connector cannot upload binary PDF content directly. A PDF can be added later with the filename:
-
-`Mahmoud_Ahmed_Alaghory_QA.pdf`
-
-The website currently links to the Markdown CV so the portfolio has a working CV immediately.
+A PDF version can also be added to this folder for one-click download.
