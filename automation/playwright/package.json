@@ -1,0 +1,18 @@
+{
+  "name": "saucedemo-login-playwright",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Sample SauceDemo login automation using Playwright and TypeScript",
+  "scripts": {
+    "test": "playwright test",
+    "test:chromium": "playwright test --project=chromium",
+    "test:headed": "playwright test --project=chromium --headed",
+    "test:ui": "playwright test --ui",
+    "test:list": "playwright test --list",
+    "report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.56.0",
+    "typescript": "^5.9.0"
+  }
+}
